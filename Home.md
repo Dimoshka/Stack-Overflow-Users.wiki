@@ -1,1 +1,1 @@
-1. [Task](/task.md)
+1. [Task](Task)
